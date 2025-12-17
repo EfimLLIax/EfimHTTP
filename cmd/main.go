@@ -14,6 +14,7 @@ func main() {
 	StartServ := server.MakeServer(ServLog)
 
 	err := StartServ.Servak.ListenAndServe()
+
 	if err != nil {
 		log.Fatal("Error when starting the server:", err)
 	}
